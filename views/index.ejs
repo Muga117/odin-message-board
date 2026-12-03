@@ -1,0 +1,12 @@
+<html>
+  <body>
+    <h1>Mini Message Board</h1>
+    <% for(let message of messages) { %>
+        <div class="message">
+            <%= message.text %>
+            <%= message.user %>
+            <%= message.added %>
+        </div>
+    <% } %>
+  </body>
+</html>
