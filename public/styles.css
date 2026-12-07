@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: grid;
+  grid-template-columns: 200px 1fr 300px;
+}
+
+nav {
+  border-right: 2px solid black;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  padding-left: 10px;
+}
+
+.message .user {
+  font-size: 80px;
+}
+
+.message .text {
+  font-size: 50px;
+}
+
+/* .messageContainer {
+  margin-left: 10px;
+} */
+
+.userContainer {
+  border-left: 2px solid black;
+}
+
+nav,
+.userContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+nav ul,
+.userContainer ul {
+  list-style-type: none;
+}
+
+nav ul,
+.userContainer li {
+  font-size: 50px;
+}
+
+nav a:visited {
+  color: black;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  padding-left: 10px;
+  font-size: 40px;
+  gap: 10px;
+}
+
+form input {
+  width: 300px;
+  height: 25px;
+}
+
+form button {
+  color: white;
+  background-color: red;
+  width: 100px;
+  height: 50px;
+  border-radius: 10px;
+  font-size: 20px;
+}
